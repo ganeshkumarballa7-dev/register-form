@@ -24,16 +24,43 @@
             border: 1px solid;
             border-radius: 10px;
         }
-        form button
-        {
-            padding: 10px;
-            color: #ffffffff;
-            background-color: #0000ffff;
-            font-weight: bold;
-            border: solid;
-            border-radius: 30px;
-            width: 150px;
-        }
         form p{
             color: #ff0000ff;
         }
+       .submit dialog
+       {
+            border-radius :20px;
+            border-color: white;
+            color: hwb(39 37% 10%);
+            font-weight: bold;
+            
+       }
+       .submit img
+       {
+            max-width: 25%;
+            height: auto;
+       }
+      .submit button
+      {
+            font-weight: bold;
+            padding: 10px;
+            color: #ffffffff;
+            background-color: #3636df;         
+            border: solid;
+            border-radius: 30px;
+            width: 150px;
+      }
+      footer 
+      {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            padding: 15px;
+      }
+
+      footer img {
+            width: 30px;
+            height: 30px;
+            background-color: #ffffffff;
+      }
